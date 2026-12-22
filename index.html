@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff0e8">
+    <meta name="description" content="Маленький сайт с милой свинкой.">
+    <title>Свинка 🐽</title>
+    <style>
+      :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+      * { box-sizing: border-box; }
+      body {
+        min-height: 100svh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        background: radial-gradient(circle at 20% 20%, #fff8f1, transparent 40%),
+          linear-gradient(145deg, #ffe9e5, #ffd8dc 55%, #ffc7d4);
+        color: #5c3541;
+      }
+      main { width: min(100% - 32px, 560px); text-align: center; padding: 32px 0; }
+      h1 { font-size: clamp(2.4rem, 8vw, 4rem); margin: 0 0 8px; letter-spacing: -.05em; }
+      p { font-size: 1.1rem; margin: 0 0 24px; }
+      img {
+        display: block;
+        width: min(100%, 440px);
+        max-height: 65svh;
+        object-fit: cover;
+        margin: auto;
+        border: 10px solid white;
+        border-radius: 28px;
+        box-shadow: 0 22px 60px #9b536047;
+      }
+      footer { margin-top: 20px; font-size: .85rem; opacity: .8; }
+      a { color: inherit; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Привет, я свинка! 🐽</h1>
+      <p>Самая милая страничка в интернете.</p>
+      <img src="piglet.jpg" alt="Пятнистый маленький поросёнок">
+      <footer>
+        Фото: <a href="https://www.pexels.com/photo/photo-of-a-mini-pig-6137255/">Jiří Mikoláš / Pexels</a>
+      </footer>
+    </main>
+  </body>
+</html>
